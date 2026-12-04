@@ -1,0 +1,139 @@
+key,sk,en
+panel_title,Náhodný zvuk,Random sound
+type_label,Typ zvuku,Sound type
+type_any,Ľubovoľný,Any
+type_bass,Bass,Bass
+type_lead,Lead,Lead
+type_pad,Pad,Pad
+type_pluck,Pluck,Pluck
+type_keys,Keys,Keys
+type_fx,FX,FX
+intensity,Intenzita,Intensity
+btn_random,Random,Random
+btn_mutate,Mutuj,Mutate
+btn_undo,Späť,Undo
+btn_stop,Stop,Stop
+locks,Zámky skupín (zaškrtnuté = nemení sa),Group locks (checked = unchanged)
+lock_osc,Oscilátory,Oscillators
+lock_mixer,Mixer,Mixer
+lock_filter,Filter,Filter
+lock_env,Obálky,Envelopes
+lock_lfo,LFO,LFO
+lock_matrix,Mod matica,Mod matrix
+lock_chorus,Chorus/Phaser,Chorus/Phaser
+lock_eq,EQ,EQ
+lock_dist,Distortion,Distortion
+lock_voice,Voice,Voice
+autoplay,Po zmene zahrať úryvok,Play a phrase after a change
+phrase_label,Úryvok,Phrase
+phrase_auto,Podľa typu,By type
+phrase_single,Jedna nota,Single note
+phrase_melody,Melódia,Melody
+phrase_chords,Akordy,Chords
+channel,"MIDI kanál (Synth 1 = 1, Synth 2 = 2)","MIDI channel (Synth 1 = 1, Synth 2 = 2)"
+history,História (posledných {n}),History (last {n})
+hist_empty,Zatiaľ prázdna.,Empty so far.
+hist_apply,Použiť,Apply
+hist_star,Obľúbené,Favourite
+kind_random,Random,Random
+kind_mutate,Mutuj,Mutate
+status_idle,Pripravené.,Ready.
+status_reading,Čítam editor…,Reading the editor…
+status_applying,Nastavujem {n} hodnôt…,Setting {n} values…
+status_done,Hotovo: zmenených {n} hodnôt.,Done: {n} values changed.
+status_undo_empty,Nie je kam sa vrátiť.,Nothing to undo.
+status_undo_done,Vrátené.,Restored.
+status_no_midi,MIDI nie je dostupné (Chrome alebo Edge a povolenie MIDI).,MIDI is not available (Chrome or Edge and MIDI permission).
+status_no_port,Circuit Tracks cez USB sa nenašiel.,Circuit Tracks was not found on USB.
+status_playing,Hrá úryvok · kanál {ch} · {port} · okt. {oct},Playing phrase · channel {ch} · {port} · oct {oct}
+status_error,Chyba: {msg},Error: {msg}
+status_busy,"Prebieha zmena, počkaj.","A change is running, wait."
+collapse_open,Otvoriť,Open
+collapse_close,Zbaliť,Collapse
+lang_toggle,EN,SK
+tip_random,"Nový zvuk: vždy vymení všetky odomknuté sekcie za časti skutočných patchov. Intenzita = divokosť (0 = čisté patche, 100 = extrémy).","New sound: always replaces every unlocked section with parts of real patches. Intensity = wildness (0 = clean patches, 100 = extremes)."
+tip_mutate,"Mutácia: len mierne zmení aktuálny zvuk, charakter zostane. Intenzita = veľkosť zmeny.","Mutate: only nudges the current sound, its character stays. Intensity = size of the change."
+btn_save,Uložiť .syx,Save .syx
+tip_save,"Stiahne aktuálny zvuk z Circuit Tracks ako .syx (názov = typ, intenzita, poradie). Nahráš ho do Components cez Packs.","Downloads the current sound from the Circuit Tracks as .syx (name = type, intensity, number). Upload it in Components via Packs."
+debug_json,JSON (debug),JSON (debug)
+status_saving,Čítam zvuk z CT…,Reading the sound from the CT…
+status_saved,Uložené: {name},Saved: {name}
+status_save_channel,Export funguje len pre kanál 1 alebo 2 (Synth 1 alebo 2).,Export works only for channel 1 or 2 (Synth 1 or 2).
+status_save_timeout,CT neodpovedala na žiadosť o zvuk.,The CT did not answer the patch request.
+btn_open,Otvoriť .syx,Open .syx
+tip_open,Načíta .syx do editora (všetky gombíky okrem makier a názvu). Components ho hneď pošle do CT.,Loads a .syx into the editor (all knobs except macros and the name). Components sends it to the CT right away.
+status_opened,Otvorené: {name} ({n} zmien).,Opened: {name} ({n} changes).
+status_bad_syx,{name} nie je synth patch Circuit Tracks.,{name} is not a Circuit Tracks synth patch.
+btn_play,▶ Play,▶ Play
+btn_loop,⟳ Loop,⟳ Loop
+btn_loop_stop,■ Loop,■ Loop
+tip_loop,"Opakuje úryvok, medzi opakovaniami pauza podľa posuvníka. Stop alebo opätovné kliknutie zastaví.",Repeats the phrase with the pause set by the slider. Stop or another click ends it.
+status_loop_wait,Loop: pauza {s} s…,Loop: pause {s} s…
+rec_title,Nahrávanie WAV (výstup CT → zvukovka),WAV recording (CT output → audio interface)
+input_label,Vstup,Input
+input_default,Predvolený vstup,Default input
+btn_inputs,Načítať vstupy,Load inputs
+tip_inputs,Vypýta povolenie mikrofónu a načíta zoznam vstupov zvukovky.,Asks for microphone permission and lists the audio inputs.
+btn_rec,● WAV,● WAV
+tip_rec,"Zahrá úryvok aktuálneho zvuku, nahrá ho aj s doznením a stiahne WAV.","Plays the phrase of the current sound, records it with its tail and downloads a WAV."
+btn_batch,● Dávka .syx → WAV,● Batch .syx → WAV
+tip_batch,"Vyber viac .syx: každý pošle do CT, zahrá, nahrá. Výsledok je jeden ZIP s WAV a analysis.csv. Pôvodný patch sa na konci vráti.","Choose several .syx files: each is sent to the CT, played and recorded. Result: one ZIP with WAVs and analysis.csv. The original patch is restored at the end."
+status_recording,Nahrávam…,Recording…
+status_recorded,Uložené {name}.wav · RMS {rms} dB · špička {peak} dB,Saved {name}.wav · RMS {rms} dB · peak {peak} dB
+status_batch,Dávka {i}/{n}: {name},Batch {i}/{n}: {name}
+status_batch_done,Dávka hotová: {n} nahrávok v ZIP.,Batch done: {n} recordings in the ZIP.
+status_no_audio,Vstup zvukovky nie je dostupný (povolenie mikrofónu alebo zlý vstup).,The audio input is not available (microphone permission or wrong input).
+level_check,Kontrola a vyrovnanie hlasitosti,Level check and levelling
+tip_level_check,"Po Random sa úryvok nahrá zo zvukovky. Ticho = nový Random, mimo cieľa = mixer sa nastaví na cieľovú hlasitosť (továrenské patche). Prahy v data/levels.csv.","After Random the phrase is recorded from the interface. Silence = new Random, off target = mixer is set to the target level (factory patches). Thresholds in data/levels.csv."
+status_retry,"Ticho ({max} dB), skúšam znova {i}/{n}…","Silent ({max} dB), trying again {i}/{n}…"
+status_quiet,Stále ticho ({max} dB). Skús iný typ alebo intenzitu.,Still silent ({max} dB). Try another type or intensity.
+status_too_loud,"Preťažené ({peak} dB), mixer stíšený.","Overloaded ({peak} dB), mixer lowered."
+status_level_ok,"Hlasitosť OK: max {max} dB, špička {peak} dB.","Level OK: max {max} dB, peak {peak} dB."
+status_level_fixed,Hlasitosť vyrovnaná: {from} → {to} dB (cieľ {target} dB).,Level adjusted: {from} → {to} dB (target {target} dB).
+status_level_limit,"Hlasitosť {max} dB, mixer už nemá rezervu.","Level {max} dB, the mixer has no headroom left."
+btn_snapshot,📷 Snapshot,📷 Snapshot
+tip_snapshot,Uloží aktuálny zvuk ako porovnávací bod.,Stores the current sound as a reference point.
+btn_ab,A/B,A/B
+tip_ab,Prepína medzi uloženým snapshotom a aktuálnym zvukom. Každé kliknutie vymení strany.,Switches between the stored snapshot and the current sound. Each click swaps sides.
+status_snap_saved,Snapshot uložený. Uprav zvuk a porovnaj cez A/B.,Snapshot stored. Edit the sound and compare with A/B.
+status_snap_none,Najprv ulož Snapshot.,Store a snapshot first.
+status_ab,Počuješ stranu {side}.,You hear side {side}.
+cross_title,Kríženie obľúbených (★),Cross favourites (★)
+parent_a,Rodič A,Parent A
+parent_b,Rodič B,Parent B
+parent_none,— označ ★ v histórii —,— star sounds in the history —
+btn_cross,🧬 Krížiť,🧬 Cross
+tip_cross,"Vytvorí potomka dvoch zvukov označených ★: gombíky medzi A a B, prepínače a matica od jedného z nich. Intenzita pridá náhodu.","Creates a child of two starred sounds: knobs between A and B, switches and the matrix from one of them. Intensity adds randomness."
+status_cross_need,Na kríženie označ ★ aspoň dva zvuky v histórii a vyber rôzne A a B.,"To cross, star at least two sounds in the history and choose different A and B."
+kind_cross,Kríženie,Cross
+type_bell,Bell,Bell
+type_string,String,String
+type_arp,Arp,Arp
+type_movement,Movement,Movement
+kind_open,Otvorené,Opened
+status_opened_many,"Otvorených {n} zvukov, v editore je {name}. Ostatné sú v histórii.","Opened {n} sounds, {name} is in the editor. The others are in the history."
+apply_fx,Pri otvorení nastaviť delay/reverb projektu CT,Set CT project delay/reverb when opening
+tip_apply_fx,"Prevedené MiniNova patche nesú delay a reverb originálu. CT ich má pre celý projekt (MIDI kanál 16): nastaví sa typ, čas a send pre zvolený synth. Ovplyvní aj ostatné stopy s nastaveným sendom.","Converted MiniNova patches carry the original delay and reverb. The CT has them per project (MIDI channel 16): type, time and the send of the chosen synth are set. Other tracks with a send are affected too."
+status_fx_applied,"Delay/reverb projektu nastavené (reverb send {rev}, delay send {dly}).","Project delay/reverb set (reverb send {rev}, delay send {dly})."
+corpus_source,Zdroj zvukov,Sound sources
+corpus_both,Vstavané + moje,Built-in + mine
+corpus_mine,Len moje (doplnené vstavanými),Mine only (topped up with built-in)
+corpus_builtin,Len vstavané,Built-in only
+tip_corpus,"Random a Mutuj skladajú zvuk z častí (oscilátory, filter, obálky…) z týchto zdrojov. Vstavané = časti patchov z bezplatných packov Novation. Moje = patche, ktoré si pridal; ostávajú len v tomto prehliadači. Pri „Len moje“ sa vstavané pridajú, keď je pre typ zvuku menej ako 20 vlastných.","Random and Mutate build a sound from parts (oscillators, filter, envelopes…) taken from these sources. Built-in = parts of patches from the free Novation packs. Mine = patches you added; they stay in this browser only. With “Mine only” the built-in parts are added when a sound type has fewer than 20 of yours."
+own_count,Moje patche: {n},My patches: {n}
+own_add_files,+ Súbory,+ Files
+own_add_folder,+ Priečinok,+ Folder
+own_clear,Vymazať moje,Clear mine
+own_clear_confirm,"Vymazať všetkých {n} vlastných patchov z tohto prehliadača? Tvoje súbory a packy sa nezmenia.","Remove all {n} of your patches from this browser? Your files and packs are not changed."
+tip_own,"Pridá patche Circuit Tracks (.syx, aj banky s viacerými patchmi) ako zdroj pre Random a Mutuj. Uložia sa len v tomto prehliadači, nikam sa neposielajú. Duplicity a tiché patche sa preskočia.","Adds Circuit Tracks patches (.syx, also banks with several patches) as a source for Random and Mutate. They are stored in this browser only and never sent anywhere. Duplicates and silent patches are skipped."
+status_own_added,"Pridané: {added}, už boli: {known}, tiché preskočené: {skipped}. Spolu mojich: {n}.","Added: {added}, already there: {known}, silent skipped: {skipped}. Mine in total: {n}."
+status_own_none,V súboroch nie je žiadny patch Circuit Tracks.,The files contain no Circuit Tracks patch.
+status_own_cleared,Moje patche sú vymazané z tohto prehliadača.,Your patches were removed from this browser.
+status_db_error,Úložisko prehliadača nefunguje: {msg},Browser storage failed: {msg}
+harvest_title,Náhodný zvuk – moje patche,Random sound – my patches
+harvest_btn,Pridať patche tohto packu,Add this pack's patches
+tip_harvest,"Prejde všetky patche otvoreného packu (záložka Patches) a pridá ich ako zdroj pre Random a Mutuj. Nič sa nestiahne do počítača a pack sa nezmení. Trvá to asi pol minúty.","Goes through all patches of the open pack (Patches tab) and adds them as a source for Random and Mutate. Nothing is downloaded to your computer and the pack is not changed. It takes about half a minute."
+harvest_none,"Nenašiel som patche. Otvor pack cez Edit a skús znova.","No patches found. Open the pack with Edit and try again."
+harvest_progress,Čítam slot {i}/{n}…,Reading slot {i}/{n}…
+harvest_failed,"Components neposlal patch, zber som zastavil. Nič sa nestiahlo.","Components did not provide a patch, collecting stopped. Nothing was downloaded."
+harvest_done,"Prečítané: {found}. Pridané: {added}, už boli: {known}, tiché preskočené: {skipped}. Spolu mojich: {n}.","Read: {found}. Added: {added}, already there: {known}, silent skipped: {skipped}. Mine in total: {n}."
